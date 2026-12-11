@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Goodbye, cruel world — my battery is at one percent and my screen "
-    "is flickering like a candle."
+    "Tell my 47 open tabs I loved them — especially whichever one is "
+    "playing music from nowhere."
 )
 
 
